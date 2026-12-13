@@ -4,13 +4,49 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>会动的签名</title>
-<meta http-equiv="refresh" content="0; url=https://b8ijl3262y-app_17kvdqsawv2-1884206466722857.aiforce.run/app/app_17kvdqsawv2/">
-<script>location.replace("https://b8ijl3262y-app_17kvdqsawv2-1884206466722857.aiforce.run/app/app_17kvdqsawv2/");</script>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@900&family=Noto+Sans+SC:wght@400&display=swap">
+<script>
+(function(){
+  var m = location.search.match(/[?&]u=([a-z0-9]+\.(gif|png|jpg|webp))/);
+  window.__U__ = m ? m[1] : null;
+  if (!window.__U__) { location.replace("https://b8ijl3262y-app_17kvdqsawv2-1884206466722857.aiforce.run/app/app_17kvdqsawv2/"); }
+})();
+</script>
 <style>
-  body { margin: 0; height: 100vh; display: flex; align-items: center; justify-content: center;
-         background: #ffffff; color: #6f6558; font-family: -apple-system, "PingFang SC", sans-serif;
-         letter-spacing: .2em; font-size: 14px; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 30px; padding: 24px;
+    background: #ffffff; color: #2a2520;
+    font-family: "Noto Sans SC", -apple-system, "PingFang SC", sans-serif;
+    overflow: hidden;
+  }
+  body.jump { background: #fff; color: #6f6558; letter-spacing: .2em; font-size: 14px; }
+  .hero { position: relative; line-height: 0; }
+  .hero img {
+    width: min(260px, 60vw); height: auto; border-radius: 24px;
+    box-shadow: 0 24px 70px -22px rgba(42,37,32,.28), 0 0 90px -30px rgba(176,138,96,.35);
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: -14%; border-radius: 32px;
+    border: 1px solid rgba(176,138,96,.22); pointer-events: none;
+  }
+  h1 { font-family: "Noto Serif SC", serif; font-size: clamp(26px,5vw,34px); font-weight: 900;
+       letter-spacing: .32em; text-indent: .32em; color: #1f1a15; }
+  .line { width: 72px; height: 1px;
+          background: linear-gradient(90deg, transparent, rgba(150,112,72,.55), transparent); }
+  p { font-size: 14px; letter-spacing: .14em; color: #6f6558; text-align: center; line-height: 2; }
 </style>
 </head>
-<body>正在打开…</body>
+<body class="jump">正在打开…</body>
+<script>
+(function(){
+  if (!window.__U__) return;
+  document.body.className = '';
+  document.body.innerHTML =
+    '<div class="hero"><img id="g" alt="动图"></div><h1>会动的签名</h1><div class="line"></div><p>你点开的是 TA 的飞书签名。</p>';
+  document.getElementById('g').src = 'gifs/' + window.__U__ + '?v=' + Date.now();
+})();
+</script>
 </html>
